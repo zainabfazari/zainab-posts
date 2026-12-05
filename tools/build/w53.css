@@ -1,0 +1,25 @@
+/* week 6 - 12 Dec 2026 — عامي بوعي 2027 */
+.photo { position:absolute; inset:0; background-size:cover; background-position:center; }
+.yr { display:grid; grid-template-columns:150px 1fr; gap:28px; align-items:start; padding:34px 0; border-bottom:2px solid rgba(255,255,255,.14); }
+.lt .yr { border-color:rgba(6,77,104,.12); }
+.yr:last-child { border-bottom:0; }
+.yr .y { font-size:40px; font-weight:700; direction:ltr; text-align:center; border-radius:18px; padding:10px 0; background:rgba(255,255,255,.12); }
+.lt .yr .y { background:#fff; color:var(--blue); }
+.yr h3 { font-size:46px; font-weight:700; line-height:1.3; margin-bottom:10px; }
+.yr p { font-size:29px; line-height:1.6; opacity:.88; }
+.quote { margin-top:16px; border-right:8px solid var(--yellow); padding:6px 22px 6px 0; font-size:30px; line-height:1.6; font-weight:700; }
+.quote small { display:block; font-weight:400; font-size:21px; opacity:.7; margin-top:6px; }
+.polaroid { position:absolute; background:#fff; padding:16px 16px 54px; border-radius:10px; box-shadow:0 20px 44px rgba(6,77,104,.25); transform:rotate(-4deg); }
+.polaroid img { display:block; width:300px; height:300px; object-fit:cover; border-radius:4px; }
+.polaroid span { position:absolute; bottom:14px; left:0; right:0; text-align:center; font-size:22px; color:var(--ink); }
+.names { display:flex; flex-wrap:wrap; gap:14px; }
+.names span { border:2px solid rgba(255,255,255,.35); border-radius:999px; padding:8px 24px; font-size:28px; opacity:.8; }
+.big-name { font-size:120px; font-weight:700; line-height:1.15; }
+.url { font-size:34px; font-weight:700; direction:ltr; }
+.step { display:grid; grid-template-columns:76px 1fr; gap:26px; align-items:start; background:#fff; border-radius:26px; padding:30px 34px; box-shadow:0 14px 34px rgba(6,77,104,.12); }
+.step .n { width:76px; height:76px; border-radius:22px; background:var(--ink); color:#fff; font-size:34px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.step.hot .n { background:var(--yellow); color:var(--ink); }
+.step b { display:block; font-size:36px; margin-bottom:6px; }
+.step p { font-size:28px; line-height:1.55; opacity:.85; }
+.ring { position:absolute; border-radius:50%; border:3px solid rgba(255,255,255,.18); }
+.dot { position:absolute; width:26px; height:26px; border-radius:50%; background:var(--yellow); }
